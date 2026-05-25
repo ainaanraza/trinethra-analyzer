@@ -1,0 +1,21 @@
+{
+  "dimensions": [
+    {
+      "name": "Execution",
+      "layer": 1,
+      "description": "Ability to coordinate, track, report, and execute tasks reliably.",
+      "scoreBand": "1-6"
+    },
+    {
+      "name": "Systems Building",
+      "layer": 2,
+      "description": "Ability to build trackers, workflows, SOPs, and structures that survive the Fellow's departure.",
+      "scoreBand": "7-10"
+    }
+  ],
+  "scoringGuidelines": {
+    "6": "Reliable executor. Highly helpful, absorbs tasks, but creates personal dependency.",
+    "7": "Independent problem identifier. Starts building basic systems (trackers, SOPs).",
+    "8": "Systems builder. Creates structures that enforce accountability without their presence."
+  }
+}
